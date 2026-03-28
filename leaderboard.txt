@@ -1,0 +1,14 @@
+1,Satvik,500,10
+2,Murari,800,15
+3,Rishith,650,12
+4,Somanath,900,18
+5,Akhil,450,8
+6,Abhishek,720,14
+7,Sharat,300,5
+8,Neeraj,850,17
+9,Ram,600,11
+10,Sita,950,20
+11,Sirisha,1000,10
+12,Krishna,101010,234
+13,Bahubali,100,33
+
